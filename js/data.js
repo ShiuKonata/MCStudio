@@ -2093,6 +2093,7 @@ const vtubers = [
     ],
 
     videos: [
+      {id:"r8o1ngnsuOc",title:"【Cover】【三周年紀念cover】如果 / BoPeepx菠蘿賽東｜結月莉莉奈Yuzukiririna",date:"2026-12-04"},
       {id:"MYidnZe4SQU",title:"【Cover】【3D COVER】雨愛/楊丞琳 你的呼吸像雨滴滲入我的愛裡｜結月莉莉奈Yuzukiririna",date:"2026-11-23"},
       {id:"xvN0HTvoqOQ",title:"【Cover】ビビデバ/星街彗星 【結月莉莉奈】 #vtuber #shorts #dancecover",date:"2026-06-17"},
       {id:"RTbFm_V7JAo",title:"【愚人節COVER】草莓味/桂香GuiXiang 甜自己一把、放自己一馬🤘｜結月莉莉奈Yuzukiririna",date:"2026-04-01"},
