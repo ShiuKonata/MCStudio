@@ -1904,6 +1904,7 @@ const vtubers = [
     ],
 
     videos: [
+      {id:"Gzjt52KUXQE",title:"【Cover】✧にっこり^^調査隊のテーマ cover by 希妮·亞里絲🤍ft. @Vaswawa @ShurakuKiriko  @Nekokaifuka22  @yawnii_aelis",date:"2026-12-05"},
       {id:"5XYkKjsobsE",title:"【Cover】✧『？？？？』/cover by 希妮·亞里絲🤍SinnieAris✨",date:"2026-11-01"},
       {id:"cxGwCl0fPY8",title:"✧『愛Dee』/cover by 希妮·亞里絲🤍SinnieAris✨ ft. @Arrynia",date:"2026-06-04"},
       {id:"a03jgfMCy60",title:"ᦠ 希妮·亞里絲 3D LIVE《Ad infinitum 剎那即永恆》ᦠ【Trailer】",date:"2026-04-25"},
