@@ -1678,6 +1678,7 @@ const vtubers = [
     ],
 
     videos: [
+      {id:"vztywps0dR8",title:"【Cover】【BanG Dream!】MyGO!!!!! 迷星叫 / Mayoiuta / 미성규 【瓦西瓦瓦 / Vaswawa Cover 歌ってみた】",date:"2026-12-09"},
       {id:"_kCqoIa-FcM",title:"【Cover】【ぼっち・ざ・ろっく！】今天我生日，ギターと孤独と蒼い惑星【瓦西瓦瓦 / Vaswawa Cover 歌ってみた】",date:"2026-09-09"},
       {id:"5IiY77i912M",title:"【星鳴 Resonance Of Stars】3D演出精華 即便是噪音也想為你而唱。ODDS & ENDS + PLATONIC GIRL 3D演出精華切片 【瓦西瓦瓦 / Vaswawa】",date:"2026-05-11"},
       {id:"Uyde6kOo648",title:"【重大消息】3D Concert coming soon 2026.04.24 請讓我用全新的姿態與你見面",date:"2026-03-27"},
