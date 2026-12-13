@@ -2629,6 +2629,7 @@ const vtubers = [
     ],
 
     videos: [
+      {id:"OL_idTAcZ8Q",title:"【Cover】【なとり】プロポーズ Cover 🌙鯨諾whalefall🐋 | #whalefall #鯨諾",date:"2026-12-12"},
       {id:"2Vo8lfr7D7E",title:"【Cover】AiNA THE END / On The Way 革命道中 鯨諾Cover | #whalefall #鯨諾",date:"2026-11-12"},
       {id:"Xbc85GBo3CE",title:"【Cover】海鳴り/ katawara Cover  -【 鯨諾&穆克蕗】",date:"2026-10-21"},
       {id:"e2PPZIsVdq4",title:"【Original】【原創BGM】躍動沙灘 | 🌙鯨諾whalefall🐋 | #whalefall #鯨諾",date:"2026-07-12"},
