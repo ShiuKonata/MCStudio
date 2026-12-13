@@ -947,6 +947,7 @@ const vtubers = [
     ],
     description: "預見所屬 EXITUS - 神無月鹿比 the 浴血地獄のザ‧梅花鹿天使 aka 世紀の開創者",
     debut: "2023-02-27",
+    graduated: true,
     graduatedDate: "2026-12-13",
     graduatedTime: "22:00:00",
     birthday: "10月22日",
