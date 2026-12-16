@@ -3013,6 +3013,7 @@ const vtubers = [
     ],
 
     videos: [
+      {id:"-IreRS_4CLo",title:"【Cover】？？？ 【諾恪里x穆克蕗 】【COVER】",date:"2026-12-16"},
       {id:"3Z7tptZ8Gys",title:"【Cover】【穆克蕗】哈士奇寶寶 Cover｜原唱・製作：詩雨蔻達【3D歡樂SONg】#穆克蕗 #哈士奇寶寶 #詩雨蔻達",date:"2026-11-10"},
       {id:"yVpYm6IGG2E",title:"【Cover】アイスドロップ／aqu3ra 【Mukuru穆克蕗 】【COVER】",date:"2026-09-11"},
       {id:"MbyQe5WhkRE",title:"【Cover】「空奏列車」／OrangeStar 【Mukuru穆克蕗 】【COVER】",date:"2026-07-09"},
