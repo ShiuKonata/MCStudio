@@ -736,6 +736,7 @@ const vtubers = [
     ],
 
     videos: [
+      {id:"6ZoYvZ4akAU",title:"【Original】🎵 討厭鬼 - 帕蘿妮 Paroniie 【Original】",date:"2026-12-18"},
       {id:"RN3QFwO9f60",title:"【Cover】🎵 家後 - 帕蘿妮 Paroniie 【COVER】",date:"2026-11-06"},
       {id:"XXEFcA_O06g",title:"【Cover】🎵 小蠻腰 - 帕蘿妮 Paroniie 【COVER】",date:"2026-10-25"},
       {id:"-c7vfzcyO_A",title:"【Cover】🎵 過去を喰らう - 帕蘿妮 Paroniie 【COVER】",date:"2026-08-01"},
@@ -816,6 +817,7 @@ const vtubers = [
       { id: "L45AX6zldZY", title: "帕蘿妮 🧪 初配信預告嗷～我想要加一點這個！再加一點那個！🎆", date: "2023-01-17" }
     ],
     shorts: [
+      {id:"rE3RSRsBvo0",title:"♦︎ .",date:"2026-12-18"},
       {id:"bQXEGrjnCCU",title:"🎵 過去を喰らう ♦︎ 帕蘿妮 Paroniie #COVER.",date:"2026-07-30"},
       {id:"Z3_Ae-vikck",title:"當一個努力鞭策學弟的學姊 ♦︎ #超自然行動組 #shorts.",date:"2026-06-27"},
       {id:"lUgS4pyjA4o",title:"沒問題沒問題隊友我拉你！ ♦︎ #APEX",date:"2025-09-27"},
