@@ -46,6 +46,7 @@ const vtubers = [
     ],
 
     videos: [
+      {id:"hde1ZglG6bA",title:"【Cover】天使にふれたよ！/K-ON💧詩雨蔻達【cover】ft.艾琳妮雅@Arrynia",date:"2026-12-18"},
       {id:"CBCI8ASlusg",title:"【Cover】千鳥/ヨルシカ💧詩雨蔻達【cover】",date:"2026-09-25"},
       { id: "69zB23Pnons", title: "【Cover】『違国日記』OP曲－ソナーレ/TOMOO💧詩雨蔻達【cover】", date: "2026-06-06" },
       { id: "pNYUnZmD0Kg", title: "【Cover】mosi mosi? / 楽音💧詩雨蔻達 #弾き語り #歌ってみた",                   date: "2026-05-28" },
@@ -817,6 +818,7 @@ const vtubers = [
       { id: "L45AX6zldZY", title: "帕蘿妮 🧪 初配信預告嗷～我想要加一點這個！再加一點那個！🎆", date: "2023-01-17" }
     ],
     shorts: [
+      {id:"lxJL4EN_mBU",title:"不要再哭了快滾去睡 ♦︎ .",date:"2026-12-18"},
       {id:"rE3RSRsBvo0",title:"♦︎ .",date:"2026-12-18"},
       {id:"bQXEGrjnCCU",title:"🎵 過去を喰らう ♦︎ 帕蘿妮 Paroniie #COVER.",date:"2026-07-30"},
       {id:"Z3_Ae-vikck",title:"當一個努力鞭策學弟的學姊 ♦︎ #超自然行動組 #shorts.",date:"2026-06-27"},
