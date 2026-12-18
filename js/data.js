@@ -713,8 +713,9 @@ const vtubers = [
     ],
     description: "這裡是帕蘿妮嗷～💧 會唱歌會吃飯會睡覺～🦖✨聽說我的一分鐘只有60秒 🎆 o(*ﾟ▽ﾟ*)o",
     debut: "2023-02-24",
+    graduated: true,
     graduatedDate: "2026-12-18",
-    graduatedTime: "22:00:00",
+    graduatedTime: "17:00:00",
     birthday: "4月17日",
     tags: ["台灣", "預見娛樂", "一期生", "Exitus", "龍", "歌勢", "吃肉肉", "亮金金"],
 
