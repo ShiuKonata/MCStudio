@@ -4529,6 +4529,7 @@ const vtubers = [
     ],
 
     videos: [
+      {id:"Ynmd4kh1dWo",title:"【Cover】Rewrite The Stars - Zac Efron & Zendaya / Covered by 珈洛 & 諾恪里",date:"2026-12-19"},
       {id:"EVs_ssYiN6o",title:"【Cover】セレナーデ / なとり ❆ 諾恪里Nokori (cover)",date:"2026-10-18"},
       {id:"sLloyrUEZyM",title:"【Cover】ROSE / HANA ❆ 7人で歌ってみた【Cover】",date:"2026-09-04"},
       {id:"reFyvzjLtdA",title:"【Cover】【鬼月中文翻唱】창귀 (倀鬼) / CHANGGWI (안예은 AHN YEEUN ) ❆ 諾恪里Nokori cover | Chinese version",date:"2026-08-17"},
