@@ -2837,6 +2837,7 @@ const vtubers = [
     ],
 
     videos: [
+      {id:"S_9tJTknd_Q",title:"【Cover】クリスマスソング / back number - 魁 Kai｜【Cover】",date:"2026-12-22"},
       {id:"u7MS3ic_3os",title:"【Cover】??? / ??? - Alluria｜【Cover】",date:"2026-11-10"},
       {id:"EMe9ATWaKwU",title:"絶対零度 Absolute Zero / なとり - 魁 Kai｜【Cover】",date:"2026-05-30"},
       {id:"u46Vc2nbYAo",title:"女孩 / 韋禮安 - 魁 Kai x 克克米伊 KeKeMii｜【Cover】",date:"2025-08-29"},
