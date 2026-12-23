@@ -3180,6 +3180,7 @@ const vtubers = [
     ],
 
     videos: [
+      {id:"NsoLJDZ-WHg",title:"【Cover】⚕︎??? / ??? - Cover",date:"2026-12-23"},
       {id:"YrLanFF-AE8",title:"【Cover】⚕︎？？？ / ？？？ - Cover【涅爾菲 Nyrfier】",date:"2026-10-10"},
       {id:"R7MoB2sMCDE",title:"⚕︎偽顏 / yama - Cover【涅爾菲 Nyrfier】",date:"2025-11-11"},
       {id:"6sQZBOrzcLw",title:"⚕︎東京フラッシュ / Vaundy - Cover【涅爾菲 Nyrfier】",date:"2025-10-11"},
