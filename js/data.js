@@ -5221,7 +5221,7 @@ const vtubers = [
     coverImage: "https://pbs.twimg.com/profile_banners/2063890473899761664/1793700011/1500x500",
     tagline: "",
     description: "「你好奇我是誰？」\n\n別急著問。\n\n先想想 \n\n你又是怎麼找到我的？\n",
-    debut: "2026-12-19",
+    debut: "2026-12-18",
     birthday: "03-25",
     tags: ["台灣", "預見娛樂", "七期生", "巢NEST"],
     youtube: "https://www.youtube.com/@YenKyuji",
