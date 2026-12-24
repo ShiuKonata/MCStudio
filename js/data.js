@@ -5195,7 +5195,7 @@ const vtubers = [
     coverImage: "https://pbs.twimg.com/profile_banners/2059531518146646016/1793691449/1500x500",
     tagline: "",
     description: "幻術瞬息變化，掌聲此起彼落\n如夢似幻的記憶，在這座劇場中永恆",
-    debut: "2026-12-18",
+    debut: "2026-12-19",
     birthday: "01-06",
     tags: ["台灣", "預見娛樂", "七期生", "巢NEST"],
     youtube: "https://www.youtube.com/@JaroMagnus",
