@@ -3369,6 +3369,7 @@ const vtubers = [
     ],
 
     videos: [
+      {id:"zSb2Htew0d0",title:"【Original】【原創曲？】貓島vlog？｜量產型猫飼步歌貳貳機 Fuka22【自彈自唱】",date:"2026-12-25"},
       {id:"ffr4Y8NobRw",title:"【Cover】ミッドナイト魯肉飯 / veno｜量產型猫飼步歌貳貳機 Fuka22【cover】",date:"2026-11-20"},
       {id:"3kOcLWFl0j8",title:"【Cover】深海のリトルクライ／sasakure.UK｜量產型猫飼步歌貳貳機 Fuka22【cover】",date:"2026-06-08"},
       {id:"5_OX73v2cXI",title:"【Cover】使用量產型的優勢唱了 プロポーズ／なとり｜量產型猫飼步歌貳貳機 Fuka22【cover】",date:"2026-06-01"},
