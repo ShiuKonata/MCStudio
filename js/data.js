@@ -20,6 +20,7 @@ const vtubers = [
     graduatedDate: "2026-12-25",
     graduatedTime: "22:00:00",
     noAutoGraduate: true,
+    hidden: true,   // 暫不在網站上顯示；要恢復時刪掉這行
     birthday: "6月6日",
     tags: ["台灣", "預見娛樂", "一期生", "Exitus", "歌勢", "吉他彈唱", "傲嬌可愛", "188cm"],
 
@@ -5265,6 +5266,11 @@ const vtubers = [
     color: "#E3CA9C"
   },
 ];
+
+// 移除標記 hidden 的成員（資料保留在上面，只是不顯示）
+for (let i = vtubers.length - 1; i >= 0; i--) {
+  if (vtubers[i].hidden) vtubers.splice(i, 1);
+}
 
 const groups = [...new Set(vtubers.map(v => v.group))];
 

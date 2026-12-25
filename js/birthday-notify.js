@@ -9,7 +9,6 @@
 
   // ── 備用生日資料（當 data.js 未載入時使用）─────────────────────
   const FALLBACK = [
-    { id:'shiucoda',      name:'詩雨蔻達',                  avatar:'https://pbs.twimg.com/profile_images/1932726820966969345/2mjbudV0_400x400.jpg',  birthday:'6月6日'  },
     { id:'rumi',          name:'懶貓子Rumi',                avatar:'https://pbs.twimg.com/profile_images/1907308386783539200/Ubw0gB20_400x400.jpg',  birthday:'8月13日' },
     { id:'paroniie',      name:'帕蘿妮',                    avatar:'https://pbs.twimg.com/profile_images/1951138431612100608/9TNlSfqW_400x400.jpg',  birthday:'4月17日' },
     { id:'lubee',         name:'神無月鹿比',                avatar:'https://pbs.twimg.com/profile_images/2006266508633366529/NjcXGLXW_400x400.png',  birthday:'10月22日'},
