@@ -1136,6 +1136,7 @@ const vtubers = [
     tagline: "",
     description: "世界第一超級無敵可愛奇美拉 § 高中生",
     debut: "2023-03-04",
+    graduated: true,
     graduatedDate: "2026-12-27",
     graduatedTime: "22:00:00",
     birthday: "5月20日",
