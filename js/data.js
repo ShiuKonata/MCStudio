@@ -1160,6 +1160,7 @@ const vtubers = [
     ],
 
     videos: [
+      {id:"4ayb0Olytio",title:"【Cover】-【姬城三千華 -- 歌ってみた】",date:"2026-12-27"},
       {id:"ltEbJdvJuTM",title:"【Cover】風的形狀 / 岑寧兒【姬城三千華 -- 歌ってみた】",date:"2026-07-26"},
       { id: "SAEckwMO3Tc", title: "【Resident Evil Survival Unit】末日來臨前請先預習！咪奇教你運氣逃生法！", date: "2026-02-08" },
       { id: "362HUnOTN4g", title: "【姬城三千華｜官方精華】💼 明明是箱內歌回接力但一直 cue 到515？？？", date: "2024-05-11" },
