@@ -2125,6 +2125,7 @@ const vtubers = [
     ],
 
     videos: [
+      {id:"pcbvHz5U_ls",title:"【Cover】【奈酒股重新上市cover】未完成婚姻論 / Dannie May｜結月莉莉奈 × 酒樂霧子",date:"2026-12-31"},
       {id:"r8o1ngnsuOc",title:"【Cover】【三周年紀念cover】如果 / BoPeepx菠蘿賽東｜結月莉莉奈Yuzukiririna",date:"2026-12-04"},
       {id:"MYidnZe4SQU",title:"【Cover】【3D COVER】雨愛/楊丞琳 你的呼吸像雨滴滲入我的愛裡｜結月莉莉奈Yuzukiririna",date:"2026-11-23"},
       {id:"xvN0HTvoqOQ",title:"【Cover】ビビデバ/星街彗星 【結月莉莉奈】 #vtuber #shorts #dancecover",date:"2026-06-17"},
